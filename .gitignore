@@ -1,0 +1,16 @@
+# binaries
+/journal
+/import
+
+# personal data
+Journal.json
+*.zip
+
+# entries are stored locally, not in the repo
+entries/*.md
+
+# macos
+.DS_Store
+
+# editor / tooling
+.claude/
